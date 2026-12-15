@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Templarature Conversion</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <label id="label">Temparature Conversion</label>
+    <br />
+    <input id="textBox" type="number" />
+    <br />
+
+    <input type="radio" id="toFahrenhit" name="convert" />
+    <label for="toFahrenhit">Celisum -> Fahrenhit</label>
+    <br />
+
+    <input type="radio" id="toCelsius" name="convert" />
+    <label for="toCelsius">Fahrenhit -> Celsius</label>
+    <br />
+
+    <button type="button" id="btnSubmit" onclick="calculate()">submit</button>
+    <br />
+
+    <p id="result"></p>
+
+    <script src="index.js"></script>
+  </body>
+</html>
